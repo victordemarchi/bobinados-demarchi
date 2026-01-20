@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bobinados Demarchi</title>
+  <style>
+    :root {
+      --acero: #2f3b45;
+      --acero-claro: #4b5a66;
+      --power: #e63946;
+      --confianza: #1d3557;
+      --fondo: #f4f6f8;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--fondo);
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--acero), var(--confianza));
+      color: white;
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      margin-top: 10px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 10px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background: var(--power);
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--confianza);
+      border-left: 6px solid var(--power);
+      padding-left: 10px;
+    }
+
+    .presentacion {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .producto {
+      background: #fff;
+      border-radius: 6px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 150px;
+      object-fit: contain;
+      margin-bottom: 10px;
+      background: #eaeaea;
+    }
+
+    .posventa {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .posventa img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #ddd;
+    }
+
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+
+    form input, form textarea {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    form button {
+      background: var(--confianza);
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background: var(--power);
+    }
+
+    .sucursales {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .sucursal {
+      background: #fff;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+
+    footer {
+      background: var(--acero);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .posventa {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bobinados Demarchi</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#posventa">Posventa</a>
+    <a href="#contacto">Contacto y Sucursales</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <h2>Inicio</h2>
+  <div class="presentacion">
+    <p><strong>Bobinados Demarchi</strong> es una empresa con más de <strong>40 años de trayectoria</strong> en el rubro eléctrico. Acompañamos a la industria, al comercio y al cliente particular con soluciones confiables en motores y bombas eléctricas.</p>
+    <p>Nuestra experiencia, combinada con atención personalizada y servicio técnico especializado, nos permite brindar respuestas sólidas y duraderas.</p>
+  </div>
+</section>
+
+<section id="productos">
+  <h2>Productos</h2>
+  <div class="productos">
+    <div class="producto"><img src="" alt="Motor monofásico" /><p>Motores monofásicos</p></div>
+    <div class="producto"><img src="" alt="Motor trifásico" /><p>Motores trifásicos</p></div>
+    <div class="producto"><img src="" alt="Bomba presurizadora" /><p>Bombas presurizadoras</p></div>
+    <div class="producto"><img src="" alt="Bomba periférica" /><p>Bombas periféricas</p></div>
+    <div class="producto"><img src="" alt="Bomba centrífuga" /><p>Bombas centrífugas</p></div>
+    <div class="producto"><img src="" alt="Bomba sumergible" /><p>Bombas sumergibles</p></div>
+  </div>
+</section>
+
+<section id="posventa">
+  <h2>Posventa</h2>
+  <div class="posventa">
+    <img src="" alt="Local Bobinados Demarchi" />
+    <form>
+      <h3>Contacto posventa</h3>
+      <input type="text" placeholder="Nombre" />
+      <input type="email" placeholder="Email" />
+      <input type="tel" placeholder="Teléfono" />
+      <textarea rows="4" placeholder="Describa su problema"></textarea>
+      <button type="button">Enviar</button>
+    </form>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto y Sucursales</h2>
+  <div class="sucursales">
+    <div class="sucursal"><strong>Goya, Corrientes</strong><br/>Dirección a definir<br/>Tel: XXXX-XXXX</div>
+    <div class="sucursal"><strong>Buenos Aires</strong><br/>Dirección a definir<br/>Tel: XXXX-XXXX</div>
+    <div class="sucursal"><strong>Rosario</strong><br/>Dirección a definir<br/>Tel: XXXX-XXXX</div>
+  </div>
+</section>
+
+<footer>
+  <p>© Bobinados Demarchi – Confianza y potencia desde hace más de 40 años</p>
+</footer>
+
+</body>
+</html>
